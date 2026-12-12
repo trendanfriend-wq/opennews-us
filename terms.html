@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Use — OpenNews US</title>
+  <meta name="description" content="Terms of use and publisher notice for OpenNews US.">
+  <meta property="og:title" content="Terms of Use — OpenNews US">
+  <style>
+:root {
+  --bg: #eef0f2;
+  --bgtop: #dfe4ea;
+  --surface: #ffffff;
+  --rail: #e5e8ed;
+  --text: #1a1c1e;
+  --text2: #3c4043;
+  --muted: #5f6368;
+  --rule: #d8dde3;
+  --accent: #007749;
+  --accent-soft: #e6f4ee;
+  --promo-bg: #f6f9f7;
+  --radius: 16px;
+}
+[data-theme="dark"] {
+  --bg: #0f1115;
+  --bgtop: #0a0c10;
+  --surface: #191c23;
+  --rail: #13161c;
+  --text: #e9eaec;
+  --text2: #c7cbd1;
+  --muted: #98a1ad;
+  --rule: #262a33;
+  --accent: #3ddc97;
+  --accent-soft: #132a21;
+  --promo-bg: #17211d;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  color-scheme: light dark;
+  scrollbar-color: var(--rule) var(--bg);
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image: linear-gradient(180deg, var(--bgtop) 0px, var(--bg) 260px);
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+::selection { background: var(--accent); color: #ffffff; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+a { color: inherit; text-decoration: none; text-underline-offset: 3px; }
+.ico { width: 15px; height: 15px; vertical-align: -2px; flex-shrink: 0; }
+.num { font-variant-numeric: tabular-nums; }
+
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 20px 56px; }
+
+/* Masthead */
+.mast {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 14px; padding: 18px 0 14px; border-bottom: 1px solid var(--rule);
+}
+.brand-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.brand { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
+.brand-dot { color: var(--accent); }
+.edition-switch { display: inline-flex; background: var(--rail); padding: 3px; border-radius: 10px; gap: 2px; }
+.edition-switch a {
+  padding: 5px 12px; border-radius: 8px; font-size: 13px; font-weight: 500; color: var(--text2);
+}
+.edition-switch a.active { background: var(--surface); color: var(--text); font-weight: 600; }
+
+.mast-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.search-box {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 6px 12px; min-width: 210px;
+}
+.search-box input {
+  border: 0; outline: 0; background: transparent; color: var(--text);
+  font-size: 14px; width: 100%;
+}
+.search-box input::placeholder { color: var(--muted); }
+.btn-ghost {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--surface); border: 1px solid var(--rule); color: var(--text2);
+  border-radius: 10px; padding: 7px 12px; font-size: 13px; font-weight: 500; cursor: pointer;
+}
+.btn-ghost:hover { border-color: var(--accent); color: var(--text); }
+
+/* Tabs (sentence case, Guardian/Google measured) */
+.tabs {
+  display: flex; gap: 6px; overflow-x: auto; padding: 12px 0 0;
+  border-bottom: 1px solid var(--rule); scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn {
+  background: none; border: 0; border-bottom: 2px solid transparent;
+  padding: 8px 12px 10px; font-size: 14px; font-weight: 500; color: var(--muted);
+  cursor: pointer; white-space: nowrap;
+}
+.tab-btn:hover { color: var(--text); }
+.tab-btn.active { color: var(--text); font-weight: 700; border-bottom-color: var(--accent); }
+
+/* Breaking strip */
+.breaking {
+  display: flex; align-items: center; gap: 12px; margin-top: 16px;
+  padding: 10px 16px; background: var(--surface); border: 1px solid var(--rule);
+  border-radius: 12px; overflow-x: auto; white-space: nowrap;
+}
+.breaking-lbl {
+  font-size: 12px; font-weight: 700; color: #ffffff; background: #c5221f;
+  padding: 2px 8px; border-radius: 6px; flex-shrink: 0;
+}
+.breaking a { font-size: 14px; color: var(--text); font-weight: 500; }
+.breaking a:hover { text-decoration: underline; }
+.breaking .sep { color: var(--muted); }
+
+/* Layout grid */
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 24px; margin-top: 20px; align-items: start; }
+@media (max-width: 980px) { .layout { grid-template-columns: 1fr; } }
+
+/* Section header */
+.sec-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin: 26px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+}
+.sec-head:first-child { margin-top: 0; }
+.sec-head h1, .sec-head h2 { margin: 0; font-size: 19px; font-weight: 700; color: var(--text); letter-spacing: -0.01em; }
+.sec-meta { font-size: 13px; color: var(--muted); }
+
+/* Hero card */
+.hero {
+  background: var(--surface); border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--rule); margin-bottom: 18px;
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+.hero .card-body { padding: 22px 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+.hero .thumb { min-height: 230px; height: 100%; }
+.hero h2 {
+  margin: 0; font-size: clamp(21px, 2.5vw, 28px); line-height: 1.24;
+  font-weight: 600; letter-spacing: -0.02em; color: var(--text); max-width: 68ch;
+}
+.hero h2 a:hover { text-decoration: underline; }
+
+/* Card Thumbnails (16:9, graceful gradient+initials fallback on missing/403) */
+.thumb {
+  position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+  background: var(--ph, linear-gradient(135deg, #3c4043 0%, #1a1c1e 100%));
+  display: flex; align-items: center; justify-content: center;
+}
+.thumb .ph {
+  font-size: 30px; font-weight: 700; letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.34); user-select: none;
+}
+.thumb img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+}
+
+/* News grid */
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 660px) { .grid { grid-template-columns: 1fr; } }
+
+.card {
+  background: var(--surface); border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--rule); display: flex; flex-direction: column;
+}
+.card .card-body {
+  padding: 16px 18px 18px; flex: 1; display: flex; flex-direction: column;
+  justify-content: space-between; gap: 12px;
+}
+.card:hover { border-color: var(--muted); }
+.card h2 {
+  margin: 0; font-size: 17px; line-height: 1.38; font-weight: 400; color: var(--text);
+}
+.card h2 a:hover { text-decoration: underline; }
+
+/* Meta & Publisher chips */
+.meta-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 12.5px; color: var(--muted); }
+.cat-pill {
+  display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 8px;
+  border-radius: 6px; color: #ffffff;
+}
+.consensus {
+  font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+  padding: 2px 8px; border-radius: 6px;
+}
+.chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 12.5px; font-weight: 500; color: var(--text2);
+  background: var(--bg); border: 1px solid var(--rule);
+  padding: 3px 9px; border-radius: 999px;
+}
+.chip:hover { border-color: var(--accent); color: var(--text); }
+.dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+.share-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; }
+.share-btn {
+  display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: var(--muted);
+  padding: 3px 7px; border-radius: 6px;
+}
+.share-btn:hover { background: var(--bg); color: var(--text); }
+
+.promo-cover {
+  position: relative; width: 100%; aspect-ratio: 16 / 10; overflow: hidden;
+  background: var(--bg); display: flex; align-items: center; justify-content: center;
+  padding: 8px;
+}
+.promo-cover img {
+  max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px; display: block;
+}
+.promo-card {
+  background: var(--promo-bg); border: 1px solid var(--rule);
+  border-radius: var(--radius); padding: 18px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+}
+.promo-card h2 { margin: 0; font-size: 16.5px; font-weight: 600; line-height: 1.35; color: var(--text); }
+.promo-card p { margin: 0; font-size: 13.5px; color: var(--text2); line-height: 1.48; }
+.promo-badge {
+  display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 8px;
+  border-radius: 6px; color: #ffffff; width: fit-content;
+}
+.promo-cta {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 600;
+  color: var(--accent); margin-top: 4px;
+}
+.promo-cta:hover { text-decoration: underline; }
+
+/* Sidebar Rail */
+.rail { display: flex; flex-direction: column; gap: 16px; position: sticky; top: 16px; }
+.rail-box {
+  background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px;
+}
+.rail-box h2 { margin: 0 0 12px; font-size: 15px; font-weight: 700; color: var(--text); }
+.trend-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.trend-list li { display: flex; gap: 10px; align-items: baseline; font-size: 13.5px; line-height: 1.35; }
+.trend-idx { font-weight: 700; color: var(--accent); min-width: 18px; }
+.trend-list a:hover { text-decoration: underline; }
+
+/* US State picker */
+.us-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
+.us-select {
+  background: var(--surface); color: var(--text); border: 1px solid var(--rule);
+  border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 500;
+}
+
+/* Footer */
+.foot {
+  margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--rule);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  font-size: 13px; color: var(--muted);
+}
+.foot a { text-decoration: underline; }
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="wrap" style="max-width:780px">
+    <header class="mast">
+      <a class="brand" href="index.html">OpenNews US<span class="brand-dot">.</span></a>
+      <a class="btn-ghost" href="index.html">Back to headlines</a>
+    </header>
+    <main style="margin-top:24px;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:28px">
+      <h1 style="margin-top:0;font-size:26px">Terms of Use</h1><p>OpenNews US is an independent headline aggregator provided for informational purposes. All linked articles, trademarks, and original reporting belong strictly to their respective publishers.</p><p>Clicking any headline or publisher chip navigates you directly to the third-party publisher website, which operates under its own terms and privacy policy. OpenNews US makes no warranties regarding third-party content or availability.</p><p>Sponsored cards are offered on a flat-rate placement basis without click or conversion guarantees. Contact us via our official repository page at <a href="https://github.com/trendanfriend-wq/opennews-us/issues" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">github.com/trendanfriend-wq/opennews-us</a>.</p>
+      <p style="color:var(--muted);font-size:13px;margin-top:24px">Last updated: 2026-12-12</p>
+    </main>
+    <footer class="foot">
+      <span>OpenNews US</span>
+      <span><a href="index.html">Headlines</a> &middot; <a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></span>
+    </footer>
+  </div>
+</body>
+</html>
