@@ -89,6 +89,30 @@ a { color: inherit; text-decoration: none; text-underline-offset: 3px; }
   border-radius: 10px; padding: 7px 12px; font-size: 13px; font-weight: 500; cursor: pointer;
 }
 .btn-ghost:hover { border-color: var(--accent); color: var(--text); }
+.btn-wa {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d6e47; color: #ffffff; border: 1px solid #0b5a3a;
+  border-radius: 10px; padding: 7px 13px; font-size: 13px; font-weight: 600;
+}
+.btn-wa:hover { background: #0a5838; }
+
+/* Featured WhatsApp Channel Card (high-contrast emerald surface) */
+.wa-box {
+  background: #0d5c3e; color: #ffffff; border: 1px solid #09442e;
+  border-radius: var(--radius); padding: 18px;
+}
+[data-theme="dark"] .wa-box { background: #104e36; border-color: #1c6b4c; }
+.wa-box h2 {
+  margin: 0 0 8px; font-size: 16px; font-weight: 700; color: #ffffff;
+  display: flex; align-items: center; gap: 8px;
+}
+.wa-box p { margin: 0 0 14px; font-size: 13.5px; line-height: 1.45; color: #dff5ec; }
+.wa-cta {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  width: 100%; background: #ffffff; color: #0b4a32; font-size: 13.5px; font-weight: 700;
+  padding: 9px 14px; border-radius: 10px;
+}
+.wa-cta:hover { background: #edf9f3; }
 
 /* Tabs (sentence case, Guardian/Google measured) */
 .tabs {
