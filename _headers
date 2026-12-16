@@ -1,0 +1,9 @@
+/brief_sa.json
+  Cache-Control: no-store
+
+/brief_us.json
+  Cache-Control: no-store
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
