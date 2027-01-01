@@ -1,135 +1,383 @@
 {
-  "generated_at": "2027-01-01T18:32:56.141442+02:00",
+  "generated_at": "2027-01-01T22:32:48.280076+02:00",
   "us_count": 500,
   "us_states_count": 50,
   "us_top": [
     {
-      "headline": "The world\u2019s oldest living chicken has a pampered perch just outside Portland",
-      "link": "https://www.oregonlive.com/living/2027/01/meet-the-fluffy-oregon-silkie-enjoying-a-pampered-life-as-the-worlds-oldest-chicken.html",
-      "state": "OR",
-      "source": "oregonlive.com",
-      "category": "world",
-      "published_at": "2027-01-01T16:30:00+00:00"
-    },
-    {
-      "headline": "Lesbian bar set to take over Nico\u2019s Tacos and Tequila Bar in Uptown Minneapolis",
-      "link": "https://www.mprnews.org/story/2027/01/01/the-brass-strap-to-open-byke-lane-lesbian-bar-in-uptown-minneapolis-nicos-location",
-      "state": "MN",
-      "source": "Homepage",
-      "category": "news",
-      "published_at": "2027-01-01T16:01:00+00:00"
-    },
-    {
-      "headline": "Tolls for drivers, fares for MTA and PATH riders going up in 2027",
-      "link": "https://gothamist.com/news/tolls-for-drivers-fares-for-mta-and-path-riders-going-up-in-2027",
-      "state": "NY",
-      "source": "Gothamist",
-      "category": "news",
-      "published_at": "2027-01-01T16:00:56+00:00"
-    },
-    {
-      "headline": "The Notary System Gets Hacked by AI",
-      "link": "https://ww2.kqed.org/news/2027/01/01/the-notary-system-gets-hacked-by-ai/",
-      "state": "CA",
-      "source": "KQED News",
-      "category": "tech",
-      "published_at": "2027-01-01T16:00:00+00:00"
-    },
-    {
-      "headline": "Opinion: Want to help a family out of poverty? Stay after the holidays",
-      "link": "https://www.deseret.com/opinion/2027/01/01/want-to-help-people-out-of-poverty-stay-after-the-holidays/",
+      "headline": "The school choice tax credit Arizona rejected, but California approved",
+      "link": "https://www.deseret.com/education/2027/01/01/education-freedom-tax-credit/",
       "state": "UT",
       "source": "Deseret News",
-      "category": "news",
-      "published_at": "2027-01-01T16:00:00+00:00"
-    },
-    {
-      "headline": "Declining Michigan labor force numbers point to economic puzzle",
-      "link": "https://www.michiganpublic.org/economy/2027-01-01/declining-michigan-labor-force-numbers-point-to-economic-puzzle",
-      "state": "MI",
-      "source": "Michigan Public",
       "category": "business",
-      "published_at": "2027-01-01T14:56:56+00:00"
+      "published_at": "2027-01-01T20:24:30+00:00"
     },
     {
-      "headline": "Fountainhead, a Frank Lloyd Wright home in Jackson, is being restored",
-      "link": "https://mississippitoday.org/2027/01/01/fountainhead-frank-llloyd-wright-restore-jackson/?utm_medium=rss",
+      "headline": "Mummers Parade 2027: Philadelphia kicks off the new year with 126th annual competition",
+      "link": "https://whyy.org/articles/mummers-parade-philadelphia-2027-photos/",
+      "state": "DE",
+      "source": "WHYY",
+      "category": "news",
+      "published_at": "2027-01-01T20:08:55+00:00"
+    },
+    {
+      "headline": "Bay Area Ridge Trail Poised to Become National Scenic Trail Following Trump Signature",
+      "link": "https://ww2.kqed.org/news/2027/01/01/bay-area-ridge-trail-poised-to-become-national-scenic-trail-following-trump-signature/",
+      "state": "CA",
+      "source": "KQED News",
+      "category": "news",
+      "published_at": "2027-01-01T20:00:00+00:00"
+    },
+    {
+      "headline": "Miss Manners: Why isn't family the priority over a part-time job she doesn't need?",
+      "link": "https://www.oregonlive.com/advice/2027/01/miss-manners-why-isnt-family-the-priority-over-a-part-time-job-she-doesnt-need.html",
+      "state": "OR",
+      "source": "oregonlive.com",
+      "category": "news",
+      "published_at": "2027-01-01T20:00:00+00:00"
+    },
+    {
+      "headline": "Two dead in Duluth shooting",
+      "link": "https://www.mprnews.org/story/2027/01/01/two-dead-duluth-shooting",
+      "state": "MN",
+      "source": "Homepage",
+      "category": "crime",
+      "published_at": "2027-01-01T19:05:43+00:00"
+    },
+    {
+      "headline": "The year ahead: What the world can expect in 2027",
+      "link": "https://www.lpm.org/news/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
+      "state": "KY",
+      "source": "Latest from LPM News",
+      "category": "world",
+      "published_at": "2027-01-01T19:03:20+00:00"
+    },
+    {
+      "headline": "Episcopal bishop remembers the lives of two Mississippi \u2018racial justice titans\u2019",
+      "link": "https://mississippitoday.org/2027/01/01/episcopal-bishop-remembers-lives-of-two-mississippi-racial-justice-titans/?utm_medium=rss",
       "state": "MS",
       "source": "Mississippi Today",
       "category": "news",
-      "published_at": "2027-01-01T12:00:00+00:00"
+      "published_at": "2027-01-01T17:00:00+00:00"
     },
     {
-      "headline": "Wisconsin TV stations are finally picking up Seahawks-Panthers",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlNjT05PZEhwcHI1MnB6NFFDdnZrRlZ6UlRrMTd4M3RWUFVrcDdXa2FnN0txRDZNWnJkeEgwNWlKemlGZmN1UDNMTTJSV0EwY3pEUHpsVXRzMEthenJNR2JSb0FBSnhRSTdtRnNiZjNXS3pIUTNpc3dBT21fUVd6YnZaLVdpTGFiNk52aWpSTDhpMVhlLTFsOFNESVNEQV9Wd1FqbW9hZ0xJOEdVQmFxT0djV0ZRTmJPQzhrSmZfVG5JclZCSXFQSGpjYlB2Rk1XbTFrNkZjWU8?oc=5",
+      "headline": "Woman injured in East Virginia Beach Boulevard shooting",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaEZWN3RDeGpLZVVxN1BGeE5tLV85ZFR2T3NHOUtPVm4zZWFCaXd1SFBQSUpJTGQtMElSd3hoaXh4WTEyOXZzb3J4UHpINklDcW5mdmhpQl9DVGZpVnFNMUZrV2RJejFJSGNNal9oYk1jU3pNdm01WjBPV28xbDFCbjZYYmZ3X2lDWWNjekdaUlo5aDR1Q0pSZ3IyNnJxWTNSeWtlMHZPeS1pc1VzNUVfcmdiTHZPYnlDSmp2eHlRR1JqU0M3NkN0d2RnWmppR2x5ejhxZ1d2Y1o5SDBxc2NhZXcwZU9SZDNCaWg3SQ?oc=5",
+      "state": "VA",
+      "source": "13newsnow.com",
+      "category": "crime",
+      "published_at": "2027-01-01T20:28:00+00:00"
+    },
+    {
+      "headline": "The Best Small Town to Visit in America Has More Restaurant Seats Than Residents",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UazhuZ1dpOFlPUzdPMWd6VHNUUjR1eXByM1drODNGT1gxZlk3SHJ5M3BVVHdTNkpUOGZmMU1VWTdBeHg1dWdndTNiclZjLThEdFpQVllKbWNDRVJCVnJwMUdCLVZpdUpuVG9TM0JXLWhPM2tUVXU1MHluRzg?oc=5",
+      "state": "NH",
+      "source": "People.com",
+      "category": "news",
+      "published_at": "2027-01-01T20:27:00+00:00"
+    },
+    {
+      "headline": "ABC7 New York 24/7 Eyewitness News Stream",
+      "link": "https://news.google.com/rss/articles/CBMi0hVBVV95cUxOMVd3RW5KNjBMMGZEbFVnN2dMWl9rQk5BemZvUDNWQ2I2T1d1S2c4MTllLVNkXzcyZVUxaS01QzNscl9MMHdUaEpjZUtqOTJjVldnb3lYWHhPX1RzeXA4ME1ldWRYSWpQZkxubTZESjJlak43dUxId184SkhINm9RY2IxTmJtRXZ6NG9pMEtaR1dDcnNqX1J5ck9BbDhCcUpmeE5FNkQyRHRRVDhJd2lYZHk4RVFiZXIwenNEX1ExOTZTelZQZ0l6eENVcUotTEN5bHRzdVY0Yl9Id3ktUUhSLUpIWWxZcC04STlWQ3hYQmJFZC1QUFJDcW91TmcyNlVZQ05rMUJaQWw0N2F2YllJbEZVal9NLTlaTFZfaWpENnJsZHl0RUFGc1VqSHVNMjhvM2JXdUVETkJud1B3OTdnUmNSaXlHZVBUTTVZeE5oU2d0V3VpejkzZE4wS29JbHRUOFdPSzRqbmZXb3pHazBFbVlWNFhCYlVzYzlQeHdCNDVRd21DbmJWMjhhY0xUZVpCRjhFdlhwUjc5bV9PdHVpNjYzWXVRWUV5TlowZG5WWHVhbzBia3htX1lxQmRnaEpnSjEtVGktWmVnM3Nyd1U0Wkx0UUVoaWFtOXBMOUVpbWxDak9adzVYbFkzWktROUNtTnYtRW14dVFJYnlxeGwyUUlFN2IyZWJlaXZlT2tQVFBpRl9zWjBJR3Z2cUItbVdSTFpJRGNBc2ZzUUFNQVVaYndEd1poVkpZRGlUWGo0TWsxN2NEUENYY1c4NjBaWlVSLXJ3X0JxVTl1QmtUZ2pydEFHemlpcEtCSU5LN2NuU1J1SzFzQWFnY1VSclFEeVNwNEZBU2dDN1NEcjZyRm9DT25HRzJhMXNrMndwM0dlcjRIUEMzaGNQaVRVWUNHLTIyUWcydEMxLUQ1c3F1ZVFseExSc2xNMjlhUUs0YmdvMG90cnQtNTJKUHRJQlZ3UDB4SDUwdVZMQWJiTGpkVnJPTEY4enJNRXVTelZkTzYyNDE5NXBMdGpKMmVfS21DelZlS3I4LXR4UUNkMGN2OWY0dDJfTWRmblRPajgtYVpEdG5OOTVPblI0WkxOTUtpUFJqRjN3X0ZOTXd1UUs4b2NtQnA0aTdzaG56QkZSWktyLUdjUks4aUZ5VVFoRHZnQ3NRZ1lpYk9fdEFQMnVkX1Bnd2VfV1duMGY4YkZKOWlSOVZUeTNiY0NzaFMyM3dGeTNuOFNFb2xUdE5KRnRRZG44dVdEQUxza0tacFhNZUF1bkdkVXRuV3JUX2dWblpEOXNaU2FNSkhrR1VvQTFSTkVZTzJ1SEFtemVrVVcxdkxuV0FQZVdkMUZiUWxyVkx5TXdiTERMRmJiVzlDRlBfZFE5WTQ4TkhSSjc0MDBPTWs2UFl5cl9aVHZYb3BJRVZIQkE4LXkyazBqWklGQk93Y0RneUc1bEpkbFlzMGdaTnZTQ0M3TlJkN3Z6cUJZMWV5WTIwbGZJaGNpTVgycE5fakduNnNQYmFENmhCWGVvRE9WVUVLWXM2Q0dIQ2tpenV0ODF3RXFtaDVWLWpJalpxXzZtWGQtWVlxYmF1Qk4ydExSa0tUQ2tXN0Z0ekhHZ3NyTFlyS21NdjJQaHRyT0thdDJxUU9MWklRWGdCREtJUkNFUnBEekdZYmtYY2NzVWxSSEJ1UGNaQlR5cDFmTHktc1hkWThwLXF4emttbWtVZjMxa1VyUUlsbFdJa1loOWNHQkFnTlFjTlJZTXNQMUJTXzBxb1c2NmlOZzNab00wUFJjRkJvWUhrbkl6bEFOMkFvQlVwTGhxTnNaS3FHeG1FR1NwY19WZW9zU3lSUy1sVGVNSGdYdlRFd2pMTk11UlpLU1huNUxXVjFfb3FTcEZNWEdpeWZwUW1HSVI3QUhoUjQtWXVxdlFOcmZUcEhlOGtXb3lSVU5ZUm43WEU3SUoxaG9Ha2NuZVZvWDk4SDY0bG93UTVhSHJvQ2VlWVIyVjltc0ppU0t6X3pSUG91Z1lUVmdWenluRkpIcUhnYkV0SUgzRVpkN0J5VjhmU1A3Q1hJbDVPSmxJWTZQRzZlWUc1eWtGcTRGU1ZaQXFoVEhUZHVUc2RBd20xbEpHUy1LOW5tMXJKaXJmaDRiUVNTUFIxWDRuUXB3THRpRlhiWnpWUE5od2FuRlo3S0oyaldlMjZaOWUyYWZfaXdHTEt4UEx0MHhqQUVGX2ZWbTFtZEJxcTdLWEFGckswbGNhSFFWclNvU29VQmd2cnEtNkpoMmtRWnJkWktUYm00bGpCclY5OVVfajFQNDJmeEZHdDllTE9wMG51dy1IZnhkZ3ZVQWg4UVlzcUFpRGVQZGs4WUM0QXNkMWxFbS14QmhIT2RrV3dZTVc0SWdFUXdCcFJiZE80Tmo2ZXZhbm9oVU1aOXlaY1l6QVNYQ21sZzJVRThLeE00QXhQQVZpdHhUb3NZSG4wR0ZTXzB6UWZ3cXBvTHFzN3RjbDQ4WThwbTd3SnlhRFZhX2dKUUhpUExEN3RIdTRaMUZsYTZJeFRUbk9zSjZJMWVaTnFRSWN2UTVEbTNOb2tfV2IyMkZPMDVGR3BrWUx1Nm44Tng1SEcyMjZoZ0ZuamdEOUFZeXQtN1dhSGlIVnhXU3BTc2xWOW8zZS1xSU0tMHlzdlJ5MTczay1EaVluQUlOTVY1UjBJcl9TSTlIVDF0YnRZUjJQcklDR3lUb2FERWNoSFNmMEVsUVpvMWdYMjRKcGtzM0ZKa1dfd2YxS1JyaUR4Vl96Vkl2M2VBTlc0ZFhQQzlhekI2bndOVWwtaFpwcVI2V3ZnSFJZMEg4Uk9mbGNsRHdSSnU3RlJyeGk5ejJ4c2d0WTNEekN3d0tNeUdBWHBUU0kxQnRITm1uSWlOQmtvZHZ6V095T3ZzRUloWkUyVy04dzB4WHVMX01hd1RmWlRqZkNLR3pZZ3ZiSnNLdy1SSTYxZkdEbGg2V0RCSEQxd004TWpDZGxxQTRKZlBsQ09iZkU3cnB2OWZmeXAwMExfUGExdS04VzZwcG1vZ0lIVTdhamEyTXpWdmxGbnJab2xuVVVuTTFSRnpoYTJhVFc5MW0xVy1TVktfNHJNN09hMG1mcjduNVRERk1NSEh1Tkh1T1J1UkhhVFU2Nmszc0hyUTZ1TlYzWEZuUUZCVHBwZzRGUURVc1RIZXpFa3hGUzctTGJxWjV0WE01eHhVYmVDT1hNWUoxQ0pYQ2YzMDAyYUlmdTBtN1Z0Um1ISE9ob2c5cU1WR3lSM2hQb01uYlhzNEozaExTc3lTU1FvMURNRlhYQmxWbURVTnV4a2hLMjBETHpaRGI2MzlZeEdSYnp5OWFCRnF3Nk1BMDYzcXFub0pYRE0tVTFpUVZyU0lsa29Zb054V0dvU0xlR0NKOWFrY2pYOExHLTZ0amlBeFh0X2ticGV5NGpxWW1FUFhTRHBXc201aERmcHVJUWtzLWc2SVVmS2Q1b0FVLVRhRTNKQzZjaUNCVzF5RVkya09FZVp5dWplTUI3TW54ckJwX3lXUHJCZVI4ZGdXZ01aRmQ3ck5ENFZINVpQYnJ1S3FrVDY3ZE1USGd4OHZId3pyUU52SUhtVWs0RHluWHRuU0RMVk9iTXJKYkVJS0RlS0V4RUFYUXduckdxc19LUXlrZ2NGUkV3STRCaU5Ga201OEpYcUN3?oc=5",
+      "state": "NY",
+      "source": "ABC7 New York",
+      "category": "news",
+      "published_at": "2027-01-01T20:21:41+00:00"
+    },
+    {
+      "headline": "8 Things to Do: Kicking off the new year in Connecticut",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNk1pUlJOT2FDWnZKYTlQRHpNa3drUzRkOExJTGg5dWVKVm5Ya2pzTURNaXpHd1ZxVDlXVlVtcWhOaHp4UFM4TWxtRnJaaW1yMWpmOGlDTTNZaXNybHVWc095UlJ5Wjg0OVVzQk9IVkZvaXdXTW1BQTRMMWdNRnBDT0xKdEhhcmFjLVV0Y3FCSzh5c1lINFBpZTUxVEVPNDDSAaQBQVVfeXFMTWx6ODVnRXdMQXBPSFoxdy0tWjJpMV93QVJwN2F5ZGsyd1YwZDlReThKZHhxNlFjU2hVOV9OLVhEYkRsWVo5M1hiaXRNRjNwbU5ENTNRaFpHYXpKemlzSXF4VXc2YWx6dk1xWXVfNFBpc2xUeGotZDM2UzZPMjNCeHdQSEFvZnZFb2ZnczlQa1NEMHV4YW12SGUtY25MOXRfeVVkOVo?oc=5",
+      "state": "CT",
+      "source": "WTNH.com",
+      "category": "news",
+      "published_at": "2027-01-01T20:21:22+00:00"
+    },
+    {
+      "headline": "\u2018Making a Murderer\u2019 subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX3dMNGE1OEloQmJ0REN6OUJzVng5amo4QV9rbVdxLXRDczZMdnlZUG9hTWx4cDdlQzlMVVlMQThIb00tS0MtdHVWS1Z0Wnc5Q21kTDVsT3ZxdlU0YU5wbnB4aEhaQnZZTDVOOWpGNWkzM05UZU9MRDE0QjFIbWFjTWZGX2kwODM2clh4dk9DdTktOENfdUpLVWZWX3IzTk5rWDctOWFVWWZaanc3S05wczFjWkM5dmJhWXF3dTctWTFTdGUyNXp0XzRMRFRHdGlUbWhr?oc=5",
       "state": "WI",
-      "source": "Acme Packing Company",
-      "category": "business",
-      "published_at": "2027-01-01T16:30:49+00:00"
+      "source": "Anchorage Daily News",
+      "category": "politics",
+      "published_at": "2027-01-01T20:18:13+00:00"
     },
     {
-      "headline": "Meta to pay Texas $150M over Cambridge Analytica, spread over 8 years",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02VzdndGoyaEtWWkdFVHJxMGhQbzBtNGtjNGoyQW1BM2U2dXVDR1EtS3VJYUExMnhBaFlYR1BBQkJrTDV2dlRjejh1eDI0ZnNWZy1mdGliT1JMNXpvdTQybk5LT3M3RlRwalBOeHA0bC1rNUFySzZSUWVEY2hhWHM?oc=5",
-      "state": "TX",
-      "source": "The Next Web",
+      "headline": "Cougars Seeking 2-0 OVC Start at Western Illinois Saturday",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3JncEVPTXBhRVYwZEptS2FSTEhndTJZWHJJSTBwYWVrTU5kRXpnNV80WU4xcWhEeGlRb3paNG1nZTdHRmF0TFhYcS1pd2YxanlRM0tibE5OMkt0NHdBYnUtUFZEU2RIdVFIX0VZd3ZqRDBjS0FzbXJ2OXZpX0RJc2FlYlNQR2t1MWlHNFRiYUszeFF0dkpYVDVuVWkzdDVWeElHQ2RxTnpzWnFNb0J5Sklwcmx4MURl?oc=5",
+      "state": "IL",
+      "source": "SIUE Cougars Official Athletic Site",
       "category": "news",
-      "published_at": "2027-01-01T16:26:33+00:00"
+      "published_at": "2027-01-01T20:17:30+00:00"
     },
     {
-      "headline": "New lease on life: Old eviction records must come off South Carolina's court website",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnl2T2Nnek9pdzd3WUpiQ1VzRzdlRWxJejZ3ZjM2Zm9MVXlFMF9IMWxZX05zOFZzRFlnVGFpWXdfVDFrN0I1N0dfT2JITXZQOHVOUElPcGF4TGxsWGRhNmJmTXZuT2xKVWFHTW1ZdWJpTlRaeVlISFRBX3Y2YlEwY0xyanNDUlhxX0xsZkZSWWROaG5kY2praGln?oc=5",
-      "state": "SC",
-      "source": "WYFF",
+      "headline": "Man dies in shooting on Detroit\u2019s east side",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3BVWnNHa0RHaWFVQUt3d3F5cFhhcnI4bVc1cjFpY2J0U2ozbXJaVS1icVhlTGU5NTZ6TXJtN25FeFhjQkFCTFZPTGszM1d2TzdYN3VSQm9GdWJyT3I1cVJmT0tEamtvVThsT00wTERFR0JJR29kdjA5enRpak5LQVpwbHZnMVBiV0RqazlLNHV5TVBrdEdSYWZYUGM?oc=5",
+      "state": "MI",
+      "source": "ClickOnDetroit | WDIV Local 4",
       "category": "crime",
-      "published_at": "2027-01-01T16:26:00+00:00"
+      "published_at": "2027-01-01T20:17:15+00:00"
     },
     {
-      "headline": "1 dead after New Year's Eve shooting in central Phoenix",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZE5sUlV5a1ViVU9PY1ZYWHJ4TWt4YjJkMllxVWFNNmV0QWRKamp3VWdWZDFUN2tKenpSWDZva0c3cGRPUmdkbExPNzRabE5aR0ZHVWljOS1qX3ZZOTdQazJZS0R4T3c0MDlDLTZQaXdkVXZHbHhDUHdJX1V1VWQ2clFTT256MjA0aUtWV3RER2ltclM0N211SXVrdG1vTDZNMmoxMTBKeGQ3NWh6aUJmNjd3eTJMVFdxLWFBRmhFX2hldW9mazE1blRNekNDc3hWdmpiWVlpdVVvWlg2aWlvTDdVdGRpZWhQMlE?oc=5",
-      "state": "AZ",
-      "source": "12News",
+      "headline": "Lincoln woman arrested after chase in Missouri, Iowa",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0dyV2ZoOW9VeXpCSlN1ZFFLTjRjejdINk9SdDA4NHJOZjZXeENvVnB3eWk0anpkWmptVTk3dmRCT2JQM3d1SE95RUNCNVBtdkI5OGZNTmNtQWdaXzdRa0RHdWRGdU9yX0szUzNpOG9PM0JuQzdyemhiejVqc00zNEtDZVZtdG1JcWVRVtIBoAFBVV95cUxNY3ZFMDh0eFBnN1dsUnV1cjZwLVhROG9NMURIR2xXckdBbzNKa0tPVlVTSDh6NGh3Ukk5LWpPdkRDemwwV3M0cWtHcVZMZ2dHbnhoLU03Z0NsbGZkSDJuVTEtcGZZN1hHUWpQZGZHQVUxQVd4Xzh2ZWdSTlRsMEpLa1NUek9uZWRIVXVCa1E4b3NSMkFtTlFPZ3dTeW9XYVRR?oc=5",
+      "state": "IA",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
       "category": "crime",
-      "published_at": "2027-01-01T16:25:00+00:00"
+      "published_at": "2027-01-01T20:15:00+00:00"
     },
     {
-      "headline": "NJ News Update \u2013 January 1, 2027",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42R1oyV1l2WWtqQklHSEFvbS1rYzdrYnZxbk5sdUZkUkVpOHh4ekdrZGVMaUtYX2xVODBsbGhibXRoOGdEOEEyOW1iSHE1V1oxQlkxOWFJbW1QeXZHcHpiSnFkblYzbkc0ZkE?oc=5",
-      "state": "NJ",
-      "source": "On New Jersey",
-      "category": "news",
-      "published_at": "2027-01-01T16:24:59+00:00"
+      "headline": "Reno police investigating vehicle crash into building on McCarran Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU2llRXQyVmFaalBhdlY2dFpCSjgxU2NuWnZvN1d6dE9KOFhaMVhRRGU1eU44djVmak9XZFZUMmNGeGx4YklvUUptM19GdGVWLUdkRmwyRlBaU0Z4ajN4aFJHcWhLelNDUC1YTllpMEVrNWF5YXdIMGVkUWtaMWY1UG1hSmhKQXZHUDlqNnFoQTdjc0dzTVpSVG5yeTBxN3pzMnlpWm54Z1B4dw?oc=5",
+      "state": "NV",
+      "source": "KRXI2",
+      "category": "crime",
+      "published_at": "2027-01-01T20:15:00+00:00"
     },
     {
-      "headline": "Kalshi Held in Contempt in Washington, Fined $120K a Day",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUkVnMF9OUkVZcHRvZHZ1V0F2SzU5ZlBORkhMeHVLNVh4OWxYNEhGdVZrWmQyXzRVS0Y3U3gxdVZhNXlhWmprd3Y4TG51M29vcGxwQWNyZ2ZxN3hjbGszZHZRMVVYM05nd0YtN0dXWUNnajc3bVg4ZHg3STBvNkZ2M29B?oc=5",
+      "headline": "No one hurt after false shooting call at Washington Square Mall, police say",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTVJkbEdzaGFMU3h4WWZDUEtrM0hiR3NsLTlTb1ZUeThPNzJFcHA2andJY09qeWtHQkh5Y2Jma3U0Q0UtNXZpU2FONklOZGRydkVGSVJzcGU4OERMWjlzaXdTcndCQVNKWVdpS2VzSTlQZzhZU0RTMVladWtRZEZzRXNIeG5vS0QxNjg4TDBFUnBWcGtIR0p0NXcxVDdqdEVQa1dlS19BaHZNdDRhQ0FEV3dkMWkwNnkwTjVWeG5xaGh5TU9pU3ZZUDZVQmNQUXdHdk5EWG1laUxNRUV1M2pSdjRQdE9NbzJ6?oc=5",
       "state": "WA",
-      "source": "Cryptonews",
-      "category": "news",
-      "published_at": "2027-01-01T16:22:47+00:00"
+      "source": "KPIC",
+      "category": "crime",
+      "published_at": "2027-01-01T20:13:04+00:00"
     },
     {
-      "headline": "Former LSU Star Players Weigh In on the Sam Leavitt-Tennessee Rumors",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1h4YW1ycWJfUVh3c2hmakxwSWFqR2xSMHhVMFNraWNPb1MwaEVXMkNWcno0dUdtZ09nZTVuOEpteVh3eXJfREwwV3VQclprNjJ1X3BWV0FuVWlfOWg3QVFMX05VUF90c050cXlwcFdRdXZCYVk2SEpjYVM1R3BJZnhnbnZ1dHNjX3ZsNlJpSkhSU0puX3Nrb2ZoUnk3X1hxaGN1X2NPVTdfTllnYlJVM1pB?oc=5",
-      "state": "TN",
-      "source": "Rocky Top Insider",
-      "category": "news",
-      "published_at": "2027-01-01T16:22:44+00:00"
+      "headline": "Colorado spent $4.3M on wolves in the latest fiscal year. Where is that money going?",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xN2x3VGJkdVk3dFI0dzRVeWg0NEQ0eENOYzFJbUNUX0hWY3pWUHBrVDNOeHN6blpQZGFyeE4wR3NPMXR4NEZ3dFVnNjZ0U2tJYjRTbkVUUzVtdGUxNVVZQXpPMlFjQnZzUG1NOTZQV0hHSEEzTXdoQjln?oc=5",
+      "state": "CO",
+      "source": "SummitDaily.com",
+      "category": "business",
+      "published_at": "2027-01-01T20:12:57+00:00"
     },
     {
-      "headline": "25-year-old Sabetha man killed, 20-year-old Topeka man injured in Brown County crash",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjJrRUdzVFhMWUtmWmFXZmxoMkp4SHplVTh0Q2g4NzQySHFDbEpxa1prVlZHM0drLTdvLUhLNmtxeTVNczdXNERZcVBpbGhraUNkUjQ1T1ZLSHFYLW1RWG1zVFFzMjlLRHc4clNWX0xjdURKanl5VU1EVmhKQXg4aHQzQjZLNklXUHJoOGV6ZG1MWkw2ZGhLNnpFUkZnVVdPazB0TVV4TU00MzM4Nlhpd2ZsVQ?oc=5",
+      "headline": "Protesters Continue Fight Against Proposed Roxbury Ice Facility",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnJ0SzdmZTJZUXRLZ0FfeG1zZnpkY0tjZzBaaEcxVEZKZGdLWFlVU05VOTZWZDktYVZPWUdEV0w1ekNDMlVSbkoyMmlKVGFpY0ktMXdXT243cjlOcDBXZzNINC10NEpPRFFWWTFUQjNYUU1iVWtGbkdVcjctd20zMnFSbG15bjRWYVh6VXR3bTVpVWxpUDlGVEpnZUZYZHNHYUVqcDF2UWg0SDJ1VjY5d0EtT2NPUy0teG9oMXUyVFdHZEpi?oc=5",
+      "state": "NJ",
+      "source": "News12 | New Jersey",
+      "category": "news",
+      "published_at": "2027-01-01T20:11:35+00:00"
+    },
+    {
+      "headline": "Bird flu confirmed at two Arkansas poultry operations",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbExIVTJvYXItRFNENVdxYmt4dUJGMlZVeGhiUEdrNFhHeGtfNS01ZE5wdjBzbGZ1a2VRWlpXcHYyR3E0TnRkTnM4SlJzRUZuNHBhb25vWnhPaDNvV1Zsd1VPV21XS095ZjJ4ZDlwWWVURWxEc2xCZ3Fnckl1WWM3djBWNElvWl9sVlE5Y195a05fQjd2Umt0Q0t2VWtoOUdhTmVWZHdwVFhOeGpvS0cyOU44VWVyMkxVRERaOG5YcUxIUEFGZHF1aUFzTUNvUnA4bHFB?oc=5",
+      "state": "AR",
+      "source": "kjnbtv.com",
+      "category": "news",
+      "published_at": "2027-01-01T20:11:00+00:00"
+    },
+    {
+      "headline": "Texas Business Court\u2019s annual report lays out wish list for lawmakers",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWJxUHVXcURmbkdkTFY2b0xNWUxZVi1KUU1uMXdENndLODZSNXRjWWJDV0huaWlhLTdPOVlkM0Vsd3ZqTWlsUnBYX2s4bFZaTzZMdU1VOG5IU1ZZZllwOTA1VE1rYm4yMkZjTmg5R1RoeGdaUWlRVjQxZ0NmZmFwS1YzWm1PMG5WTUJWb2FWN1pxTWZmQUlSNUYtelVkWURTcXc?oc=5",
+      "state": "TX",
+      "source": "Dallas News",
+      "category": "business",
+      "published_at": "2027-01-01T20:06:34+00:00"
+    },
+    {
+      "headline": "South Dakota Consumers to Receive Nearly $19,000 In Nationwide Debt Collection Settlement",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFhXWGpKQlJ1bVpyOXd4aXNLNjltNWNsZmVSNmtqVWQ0S3NzU2xLd2NPdUx4WVBQS2dWZkEySzJvdlVjZjBNeHRXbjFRVjQyaTFxZ1NLYW45Q2hKRHlIeTZXVVlDcFFwZGJENFFsTXFEUHBlZElzQndfMWNnaU1KTngxLWh3N1pKNFpKQXlqMmhpOHV2eVlRbDhjRXQwXzgyNzNwdlJXU19nUQ?oc=5",
+      "state": "ND",
+      "source": "Mitchell Now",
+      "category": "news",
+      "published_at": "2027-01-01T20:04:09+00:00"
+    },
+    {
+      "headline": "South Dakota Consumers to Receive Nearly $19,000 In Nationwide Debt Collection Settlement",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFhXWGpKQlJ1bVpyOXd4aXNLNjltNWNsZmVSNmtqVWQ0S3NzU2xLd2NPdUx4WVBQS2dWZkEySzJvdlVjZjBNeHRXbjFRVjQyaTFxZ1NLYW45Q2hKRHlIeTZXVVlDcFFwZGJENFFsTXFEUHBlZElzQndfMWNnaU1KTngxLWh3N1pKNFpKQXlqMmhpOHV2eVlRbDhjRXQwXzgyNzNwdlJXU19nUQ?oc=5",
+      "state": "SD",
+      "source": "Mitchell Now",
+      "category": "news",
+      "published_at": "2027-01-01T20:04:09+00:00"
+    },
+    {
+      "headline": "As they start 2027, Mainers put a focus on kindness and slowing down - Portland Press Herald",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWl3Wk5ONXZuZ3BWa0R0RjF0QTN6VWF4c1lRc3BKYmlpOTlBYlVwWF9hN2FuLTVfV1BoVkx6cTl4LWxiWmFETXphbDAwNmZPLS14aUtPWFctTFp4QUtzS2JDd09lWVVuNURpMWdGNjcxTXpnVGdxRk1TOThXRXFkbTV6RzJ0eDZnaUg5MEdKZV9RNnhxOF9kYUxGN0lKaFJ3Vll5ZlhvU2Ztc2c?oc=5",
+      "state": "ME",
+      "source": "Maine Sunday Telegram",
+      "category": "news",
+      "published_at": "2027-01-01T20:03:21+00:00"
+    },
+    {
+      "headline": "Bloopers from Secret Santa 2026: What you didn\u2019t see when the cameras were rolling.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekQ1Y0o0OUhxbWRXSTRvV1V4aGc3VEVNNXYtR2ZDeExaRERrZkdXUlJYeklXMTZfZkxrWXpWNjZTdnJna1hzZG5RNWc3YjBaXzE1ZVdKVjFtVldmT3BwWERpVlVxSzEyaGR5SXpIUW9KSDQzQnNZdV94RFFJWFIyVy1BRjVRS2NOWmt1ZGplOFhmY0VqTWlVN0Jxem5SQ0lLT0RiZVF1NUtYTkozQ2lKMzl3cm4zVUJoTWpBZC1BTEJ6N2ZzaHdHamgzVXZTTVA3TzFj?oc=5",
+      "state": "ID",
+      "source": "East Idaho News",
+      "category": "news",
+      "published_at": "2027-01-01T20:00:00+00:00"
+    },
+    {
+      "headline": "Key Oklahoma Players Out for Saturday s Citrus Bowl",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOWpRVUxhb2tkYnItVzZYdFhvS0diNk5NVzE2UTFhZUx4cm1MdmdKbWJUdHRRWE9idHhzZzctNVh6NjBLMkdOMEJ3TThNX3Zra1p2QlBPSS1jbDhSTkdfTnV1b1VjbTFKbWp3Zl9ZOXlKMWoyVmx3ZTBNeVJlQ18yZVA3ZzVWVTQ?oc=5",
+      "state": "OK",
+      "source": "KOKH",
+      "category": "news",
+      "published_at": "2027-01-01T19:58:29+00:00"
+    },
+    {
+      "headline": "Out with the old, in with the newborn: SW FL's first baby of 2027",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWdrVWpBRldSMWxqNXp3TWpmanZOMmpsVzRLaHBQTGpMeTBuUlM3VjJPT3EtWmFySEh3RmRTcjFEZG1OVXEwTkY2Q09yT210b0UzcDhRbE51UTdIN1pJT0NCd2s3RDFRTmpZMENhZXBfQzBMdnBwcWVoRXZxY2ZGS2JkUlRWNEF4QlBkS3VsbVRreDhXSzdEbDl2YWRHdnozeE1HNkhBbmU0TTF3Zjc4cklmV1dRSGY3ZGpPZEJRcVY2aEN2dkNLMw?oc=5",
+      "state": "FL",
+      "source": "The News-Press",
+      "category": "news",
+      "published_at": "2027-01-01T19:58:00+00:00"
+    },
+    {
+      "headline": "New Italian restaurant sets opening date on Kansas City\u2019s Country Club Plaza",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXpNMjRHeG1VYlBCa1RxYmxUN2owQ1p2UFd4YTdwSmZxYXpUT29icm5IYloxWFhGYUdsRzRjbVpiM0d0aVJVUVRqTU56SnBrTW4wTGZwZXl0VHNJWi1WWHFCbzlPdjRXdTh0SFRmbjRCZG9qd2MwNk5GWXBOTFF1UEN2RDNEOUZNcjM5RmY4aFA4enpSSGI5RjZWaktxVmtIekhBMkZ0QTQ5d9IBvgFBVV95cUxORG5FSV9vRGZ0Mjg3eHM3bmcwUGZycG0zLTBrQzVxcEYyc0o4S0lVY0o3UlNuclc5U3FXcXpyX1NGSXhhakIxNmZFa0Y4WVhDaFhURU1sVzNGTUs3N1JCRElFcG82U0RpelBIRWZSV1loemFQbXVmN0NadWRXZkdwMEtvejBYcFlJQjVKWTdjaG41a1dUd1VYU2szcnE0Q3FlVEpzWFRzRC0xT3ljVG5XclpMWGcxdTNrbmJrOGJB?oc=5",
       "state": "KS",
-      "source": "KWCH",
+      "source": "KCTV",
       "category": "news",
-      "published_at": "2027-01-01T16:22:00+00:00"
+      "published_at": "2027-01-01T19:54:00+00:00"
     },
     {
-      "headline": "Mission Honor to take Kentucky vets to Vietnam Wall replica in Elizabethtown",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXU0M1FuSzdCdDExUVl1OW9rLXByR2lTMURWYWZ6UlFYd3RILXRZRHozcExkWkpnblM4M3FoVmlLQ0R1SXRmSGNZcHpzTG1jT3h5andDMXIyZ2hJRGxfb1lkZUZfNzdSdG0tdnRsR1dkY0FuVkw2U2cyamZHUUpjZ1otNkJ6LUhoWnZ2eGdOWFRDVjFjV0ltcXgyeHI3OTZCQUN1U3A1OXlYaklENndnLVln?oc=5",
-      "state": "KY",
-      "source": "Kentucky Living",
+      "headline": "Pennsylvania Great Outdoors Announces Four Photo Contests for 2027",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZUNLUEJFQkFzcGFNYl9OLVRZR001Q2VhZHNMNVhGRUtENHpsTDNEdUg2SVFwM3dKWUhuUFlmUTJnTXVoVy1lUTNld2xuWmdkRE5DNF9iNHBQa3VhdUw5X3pUMVV1UXVtZUZQRFhIRTB4MkRqTzl0NTMtNG5fSTBnS3lkOE1zU3dBaTFTclJWWFNlTnd6OHlFMTVlaEwtZjVVTl9pQ1kyMU1BQkM1bzc5ZldxMF9sM2FyV2xyWmg5dXNtWV9jQ1E?oc=5",
+      "state": "PA",
+      "source": "exploreClarion",
       "category": "news",
-      "published_at": "2027-01-01T16:14:06+00:00"
+      "published_at": "2027-01-01T19:52:30+00:00"
+    },
+    {
+      "headline": "MSHP report says girl who died in Callaway County UTV crash was from Massachusetts",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZmdlUFBsc2FScHFZREdhbGRLSnFMUnJPNzd5VTVsTEZCMG5jSnFRNExVbnhpVEhFZERZWUdUazFCcGZjUEZlT2h5WWYwOXRPSE1FUTBocWtxSFhvOHd5b3JsZWpPUXp4TFI3UWpLVmZQbUpxN0VjWEpTUU1hLUp1bHNONG1FUGFLWWUtREJ3VDhRd2pSd3p0VDNMR3FaRGl6MHpwV1ZUdnV0V1dSTlRCNzNHX3FjY29Ia01nSDFaNTJLNFlrdHdqZTRBM2tRcHd5N0x6NjdoakJTb3RKMWZncmZ6S05NS0k?oc=5",
+      "state": "MA",
+      "source": "ABC17NEWS",
+      "category": "news",
+      "published_at": "2027-01-01T19:51:43+00:00"
+    },
+    {
+      "headline": "Indiana issues Silver Alert for woman police say was taken by force",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNFBLcTVLMWtXaFZic2JjZUxnYnBwZVFOVk10YndpZXFKRkJQVmhHZHNIVU9aNWVUbVJTUXVyaU9pbU00a3MyeWJyMEhhVXo5ZHB4MWpTNEE4UEtka0FERHg4VUpoU3RmcW1ZYTB3eTZ2OG1fMXV3Yjc3Z1Q0QjlHazc5d1hEbno3YUJDOF9MVl9vSG5EaXpSSEpobFRmUm91Snppd2FUald0di1faGdXeXZ2MnVMZHBIbHJCWXlaaUdMWkZOTWdnNVhiVktqRHNiUktwdzE2X29wWTh4V0w4UlpDX2NUUlVKYWk0?oc=5",
+      "state": "IN",
+      "source": "starcitytv.com",
+      "category": "crime",
+      "published_at": "2027-01-01T19:51:00+00:00"
+    },
+    {
+      "headline": "Full Guide to Vanderbilt vs. Tennessee: Where, When, TV, Streaming, Starting Lineups",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2txcjN4Rlo4VVU3S2EwYUJ5SkcwcHI4NVRXcW0yOWlxakFGU3c0NEY3N2ZFck9ycTcxdXRIOGduQnptZDV0QklsR1RhY2FJb3JNcTNQOHB6M1VVT0tqZXVrb0JqRTVGLTRPQnpaZHVBLXJwX2NUMDJTYkltU3BHY3ltel9GMWtIc2NKRW1DeG9WRXNTYTFFOUlXMU1SY3RIODY3cTlWRWJFTUVqR2lLQWdhLXhxRG0tc1laMQ?oc=5",
+      "state": "TN",
+      "source": "Busting Brackets",
+      "category": "news",
+      "published_at": "2027-01-01T19:50:43+00:00"
+    },
+    {
+      "headline": "Former Georgia House candidate arrested over alleged tampering with federal vehicles",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUms0bUhNZlRYTUlfREtTRDRqWWg2aWQ3aEd2Z0xteXZ5WG1xWjlhQi1iN3gzakR5WFFiZ0JRTXJTYnE0QnktZ1kyc2tQemJDeTR1VkhnUzNtcndxd2tvTTJ3QnhlYVk4bEk5OHNPaEdHSDdNZFFIazhXUDNLRUpCLU1vNklrS3dBVzEtSjlSZFJjSVZTNks1WUhvRHktZkJONElRTjZYWTdlMlhaTEYwNlM1bF9ZZXBYRU9wNkJQMA?oc=5",
+      "state": "GA",
+      "source": "CBS News",
+      "category": "crime",
+      "published_at": "2027-01-01T19:49:19+00:00"
+    },
+    {
+      "headline": "Dump truck crashes into overpass sign in Arizona",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1RuVVVVZWQzSUJrZ3N0enRKdFQ3OEVMemFQUlI0V0NiNkxGRGZNdXB4dk1NNWtRNG1VdVplVVUyZ2h0ZWhqSzFzLWp1M1lCbVBOVk5VWUdNTkxKVXFHMTQ4Rk0xQ1RLTFZqUEdTTDEzUFdoS2VpSGJ6QzUyM0FmbGFWa0JUM1Fmbkhmd3hZQ1dRUkZZUjB3SkF5UQ?oc=5",
+      "state": "AZ",
+      "source": "KYMA",
+      "category": "news",
+      "published_at": "2027-01-01T19:44:08+00:00"
+    },
+    {
+      "headline": "\u2018Making a Murderer\u2019 subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWdEd0E1TmZ2NE5OblN6UEpBYkhwOFJVSko2Q21MQlZwN1R1NVNZMmtpano0MW1adTJUZXJlakNZaDZhYmtqX2tvSjhuYzVYU2ZHTnlQVXlGT0hQallDLXV4Nmdmc2E1SERHamlSQTFnNENvQkxkWlRCYXpqckdVTVJvUFZ6S29XYzJWM1pSQkZSYnJ6RXpKR2xTR2xJZGlIcmlSSTQxcmVqZ2NuRlpDN09Ja2tWd9IBuwFBVV95cUxPVVFQUHEwcHZvaWpQbjluMUJFY3JBVTdleWgyZV9CZWd3VUN4RWprVXRyZ1FwTDFyWExWSWgzMnhSTVB3LWxYT2NmX1B4OGJJQ290dzFNS3dWRjY2aWplc3FmN3ZRSC1pNGNxRXhrdVUxamZpZTF4T1JDX0ZGMUxVZEFFV0NMNVFPeWp0ck9zdlhveXMwM09WUEJLQl9UWjJ5N2loWVVGVElYWUh1T2VaX3lieE1SZWxJU2Nj?oc=5",
+      "state": "OH",
+      "source": "FOX 8 News",
+      "category": "politics",
+      "published_at": "2027-01-01T19:41:21+00:00"
+    },
+    {
+      "headline": "Scam targets Maui County homeowners",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnc3T0JEZzR3Z1BtYVBvbVFKVnRpNFBhQ2NkSzZZWm9aOU9RYm5Nd1RBTDNIeFc4NF9DYi01S2U4S3A1M1BBM2Z6VHBQcTZ5MjByMjNPa1VSZm9QdjNwSllScF9XUl80TGl4SlZ4R0dfYlVKbFhHMDRSNG52c29ZNFA5RQ?oc=5",
+      "state": "HI",
+      "source": "Hawaii News Now",
+      "category": "news",
+      "published_at": "2027-01-01T19:32:00+00:00"
+    },
+    {
+      "headline": "SCDMV unveils 'Where the Revolution Was Won' license plate",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTGJydlRRTHpKbUFtMjFOdVBSWWhJQ091enFCZHU4QXhScjM2YnFROUFLTFFaSXd6X3dVX3VuWTlrbHpQV0pZb3NJeFNYYU9MTWFQRUIyVTZ1R1ltYnpMVThYOHI0SU5jQnFZbHk0NVg1Z3ItRHhOZ2Q0aFIxV0xwaWVPSFY3X3V4bF9oNzNNOUZEcTk4T01WcTY0NTJROVpGaEQzdnExd3laQTlpTGJ1YUpPRW1pWEZxZEQyYWx1blZjeDNKRVIwdV9GXzk5eW45WXdtT3l5UDJhd0pXZHkzM19TdE5NbUJDSVZCZHIyWDVJOEZGVDBvZlkySVQ?oc=5",
+      "state": "SC",
+      "source": "WPDE",
+      "category": "news",
+      "published_at": "2027-01-01T19:29:57+00:00"
+    },
+    {
+      "headline": "Alabama has multiple connections to new Lana Del Rey album",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3FMWUhoWmQxamVDSjl0WnpTYlJ3akdTS1JCbGRZVmVPWm1sVHItY1haWXJfS2NkZVFFeER5TUttOXhKMHlWelhhRk9rLTVFWkpOS3dlTTZXTW1weThwaTBLYXRQdl8tN2RQNDRMMGRiYndCNzdMTnBUSGgwQmJ5SmFYRV9aVjhzN1c3eEItNW1oV0cxTEZHcTc0ZWVBQktjVGNVUUpOMkFLX3ZRZWfSAcIBQVVfeXFMTmt0WkJZSDlmZ1hxR01vZjEyQ0pKMXVGZEFJTHhqZ3V1bDc3c2ZRSUdsalJ2RGlfUGp6V3pVTWVkNTZHdWdWUENFbk40a19iQ2lxcUItZnA3c3RxZ1ZNdE5ZMGwyYkF0UWloZHlmajhyRnhvV2RSSTN0LTFDM29jTzlOeWUxdTVWOEQyc0IxcXhSRXAtZWhjdWxiTDdfVHBYVE53X2dRb2pqRklKR25IR01WaVlma1dBeVgyYkdheVppa3c?oc=5",
+      "state": "AL",
+      "source": "AL.com",
+      "category": "news",
+      "published_at": "2027-01-01T19:25:00+00:00"
+    },
+    {
+      "headline": "Meet New Mexico\u2019s New Year\u2019s babies!",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1faF9TODlnR2hIalMzalFZN2NmdEdIT0xBcHdjZjUwaF9QUlBNODJwanFRY0tMTFpud3RQQWIyT1dYR282SE9xbDJpVTBPRWE2cXY5RFAwX0JfUU1WZ3dMM0FlT0hmOVVDczlUeHhpeFplNVU?oc=5",
+      "state": "NM",
+      "source": "KOB 4",
+      "category": "news",
+      "published_at": "2027-01-01T19:24:11+00:00"
+    },
+    {
+      "headline": "WV Supreme Court sets 2027 judgment interest rate at 6.75%",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU095YTFWTGhEeTBsOEVnVzVQck1BLXVTTjhZU2R5UV9zMFpCdXp3RHQ1a3llYTF3cktGOWc4RUlXWFZsZk9hdjRaRGlQMWp1WXNReXlCRDhrOTZlVDJaQ3FuZmJ5V2JTd2hZaU9jbURRbTd3T0FRdmFacXNYSjJRalJ2RFlwVk5LWDVsX3l3?oc=5",
+      "state": "WV",
+      "source": "WV News",
+      "category": "business",
+      "published_at": "2027-01-01T19:18:24+00:00"
+    },
+    {
+      "headline": "He Left Her His Remote Wyoming Bar, Then She Had To Shut It Down",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGtnSGU1N0dLcjU0UjRnWFFfR2wyTDRNN0JFNG1QdmhBQVQ0RWJGTkp1T3RDNVJRMllGSmJjOWhCRF9ZQnAzLThnc1lXeHFZZWJIR2JaakRORFhmVXV3dlRlaE9GSGV0aHM2RjZ4Q3JYeGlrNkVwVkttM2tpNmxkaGpvc2tQTURlTFl5MXhzclk1WEI0MklaTFBtYUhGWHp2U1RoV3VVWWxWM2ZPVW5PYldJck5xRk0?oc=5",
+      "state": "WY",
+      "source": "Cowboy State Daily",
+      "category": "news",
+      "published_at": "2027-01-01T19:12:00+00:00"
+    },
+    {
+      "headline": "NC Gov. Stein signs HB 308 into law",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XV1lwYnk3b0Z4cXl3OURQMmJVZjZwY2pUd09CemVhNlVZdGc5dkxjNDJ6aTRZeW1STVRaTGlmN0lURDA1MTRsR1hiSzdqcUpISWJHb0Yyal9OdlpZSlJIYlJsQTJuS1Fmcnd6T25SSXJyT0p1MEE?oc=5",
+      "state": "NC",
+      "source": "WITN",
+      "category": "news",
+      "published_at": "2027-01-01T19:04:00+00:00"
+    },
+    {
+      "headline": "Unemployment benefit boost, trawler monitoring, health insurance decisions: Several Alaska laws go into effect",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbFA5ZGU2ellfdFlKZFNfS1Y4WjdRUzZOQlVTOVBPMUU4TWotZlF1RW15Sjd4N3BkdFdhZGpuVlVma1k4VDhVbVZHRWxJYm5MWlJFVTZYdFUyZk5oT3l1WnVaLUNDNG93UkF6cnpXZ2lZOFlDSV9PbHIweFJoOWhkZ2hlVWg5X1dCX3lBQzd6WlpESVZKM2lBQkNjQ3BCMkxValdHSnluZnRxOWE3bUZ0WHhOcWZTbVJBc1B2Y0VEMUl5Ulczd1VMZHhsaHVCSEpwYjBZX0syVnR1N1RRWVE1MldqbENiZmV3TmNjMmUzTWRWcnVjMXpWbHlSRQ?oc=5",
+      "state": "AK",
+      "source": "Anchorage Daily News",
+      "category": "business",
+      "published_at": "2027-01-01T18:56:59+00:00"
+    },
+    {
+      "headline": "Federal data puts dollar value on outdoor recreation in Vermont",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGh3R19ieDBqNGFnY2Q4Y0VKYklxX25KT1JmRXhrYUVLX1RfVnFBVDd1WXdZSkVPLTVTSUtDYS1hb3ZNNGgxc2ZSUEt2bG44c1J2al9xcGdKMlo1ZHo5cXlmdmhXaUs1d2NKaFdybVJYREk1UWRzbWRmN0R6S2pIYUdYeEdpV3FBLWZoZnpPS2thOElGaXlidjVWbU9yMGlSaXZPS25XaXJHMTBWOWt6ajJ3?oc=5",
+      "state": "VT",
+      "source": "WPTZ",
+      "category": "news",
+      "published_at": "2027-01-01T18:55:00+00:00"
+    },
+    {
+      "headline": "Calendar highlights Christian women making a difference in Louisiana",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeWRrRjF3blI2UWRvZUI5UUx6UlRtVmtLcFhvN0hfM2JnMzU0WXAweWdFckRWNlROMkRQMXB1RzZqTVFWRnlQWGNpZlNFU3ZpUG1BWTZOTEdDYktPMENweWdOOHN3b05QOVBSMlFMYWIwREI5R25vVDYzN3NvX3FJcXNVOFZLeVUtbE9aLVFDc1FxVjI3dFU0dUZMdmlsS2pMdk9YOGYtOHdpMl80NmRKT1F5N3h2YWdxbnFZ?oc=5",
+      "state": "LA",
+      "source": "Yahoo",
+      "category": "news",
+      "published_at": "2027-01-01T18:46:07+00:00"
+    },
+    {
+      "headline": "Baltimore Ravens superfan 'Real Fan Dan' leans on his flock after losing the love of his life, Robin",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTRmQ0g3dzFCRVR4Rk9FRTlFWVFtRmMwdVVJS0FjZGh5WnRuaEZwNHRRZG5xcXoxb0EzekJkSFl5VDEyUGhCcXc0NmQ3RTh5WlowUWtYRUNQZkxmNlkxazJtbFBfaTJmUjZtYnlJNjhqV0JnWDlWZW41SkotNjdoTTVsSXhIWEp6UWNDUXZxQUdsWF9DZU5xdU5iWDNuUTZfZmhnUW45S1JLRHgtT0tKcVY1Z2RZdkQ1TW94M1VTVU0?oc=5",
+      "state": "MD",
+      "source": "WMAR 2 News Baltimore",
+      "category": "news",
+      "published_at": "2027-01-01T18:27:23+00:00"
+    },
+    {
+      "headline": "Texas among states affected by cheese recall amid listeria outbreak",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeUQ2MEpla1VmYTFKMG5KYWN0NVZPMHA1a3JvY0ZHS2d4WGdXa2hkWTBObThZc005d3FxdjZLT1ctdUI0S2ZudTVZR2J6blJqM1lzMkppLTdBcmt4NEY1dXpNZjNFcC1sQ3phc0N4ZnllWkFGcnFrT1ZTMEtVbE5Yd0ZSZDdGV0xKS0lQMU5HQVBTa1dCdmR2dFJ3WWhfcUpvV19KQUtWU0ZUbXIx?oc=5",
+      "state": "RI",
+      "source": "San Antonio Express-News",
+      "category": "news",
+      "published_at": "2027-01-01T17:08:55+00:00"
     },
     {
       "headline": "Nebraska trip the start of hellacious Big Ten road slate for MSU",
@@ -140,174 +388,6 @@
       "published_at": "2027-01-01T16:11:00+00:00"
     },
     {
-      "headline": "No More Ghost Lanes: Rhode Island Becomes First U.S. State to Restrict Grocery Store Self-Checkout",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZC1FYmRpSzc5enFfekVGSGNNeUVYdHAxZlZ3TEs4d2Vsd2o3TTBobVo3ZEZNNG53LTc0c09lN1hqZmdhUjVza1d3b0VEQUVMU2xDYXNVWHBKN01wN1pTYzFfREFnc3hKVUhGZ0tQM1FMUkNFc0E2MHlKTUdTbWV0NnFwX3BnM0p4cDZtdnV3?oc=5",
-      "state": "RI",
-      "source": "Yahoo",
-      "category": "news",
-      "published_at": "2027-01-01T16:10:04+00:00"
-    },
-    {
-      "headline": "FOX Local airing 'Georgia Watch Along' for Chick-fil-A Peach Bowl",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2wxMWFDanZnWGRDaHg3SmtIbzJBSlBaaWtWbDZudEllTk1YWS0zVW5XYndKSFhUbTVnS2kza2VCeEFfZkR5NVNyR3lwcnFJemo2MGo2dHVfNG45cjZmWFU3NDhlY2ZXREZJWHpuMTg3TkMzaXBvdTR4N2RzdzRwSnY1SVJsaWozcjdWd3c4bElHZFp0Vk5N0gGcAUFVX3lxTE9pTkZoSXUyREtDekpHNC1XRGxrLW85TUlLVVdXN1BWVDVOUDhxSWZtWjhFZkNJUlNWREkwX2ZtTHlLNDlVX0kzUndxZjhTZTZMczV1TzNJaWZGX0t1QUZ4VFVlYUNKNTVleDdoclF2UHpxenNJSzJHNVB5WlMwSE0yb1hUWDVBUzhrZkctOHpEaWZlZVFMRWFHcFRDTg?oc=5",
-      "state": "GA",
-      "source": "FOX 5 Atlanta",
-      "category": "news",
-      "published_at": "2027-01-01T16:07:56+00:00"
-    },
-    {
-      "headline": "New laws, regulations in effect for Illinois",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaTEzU05IWG1NY1ZmNFJjQVlFXzBqNkd0MVkteFdyY2RrUlpYeGp2eUJsRzBndjRWR2VkMnFnWGhqNFFkSlctQmw5LUVzY2NVbHV0VDVSd2cwZkc2UndnLTY0azVpNjQzWlNaWVhLcThVNElobmFiVWZxMEhMVDM1ZENNeFJYT3J4a3c?oc=5",
-      "state": "IL",
-      "source": "CBS News",
-      "category": "news",
-      "published_at": "2027-01-01T16:05:00+00:00"
-    },
-    {
-      "headline": "New tolls take effect on four North Carolina ferry routes Jan. 1",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWhsMG1QQWdSbll1RUJtc256bi1Cd1BuSmtRcm90M09CZDBUUHRMRG5oTlRJekZ6NzdmVnFFaERvenF4M3FrSjQxeFVNRjJ3MzhiVG9ZSk9SVnlrcFBDSDNIS21zRFZxcXhUekxIeFVCNXl6TzJxVzA4QVMxS25tRXhDRWg4R1VfZ2dtdkxMWDdmeGRfN0lGeg?oc=5",
-      "state": "NC",
-      "source": "WCTI",
-      "category": "news",
-      "published_at": "2027-01-01T16:04:31+00:00"
-    },
-    {
-      "headline": "India Kashmir Daily Life",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3N4cXlCQkZmelpndDBFVmZnNXQ3QUhYQUZ5N2w1OTVMQ3RPZ1NxR09vY1JIUkFremxxUjVsdWtyX1gzTXFCXzY0c3BLY3NBS09PM0xwYmhjdUQycG95M01KU2dxeXpoSk13RWRHUXhhdU1waTluYW9PejRqNzZxVGh3RF9Ya3BOdXZsaV9EeS10VDY0Ny0xNmpwOGkzcmxxRjVXVURCbmpLQ0VzdnRaVw?oc=5",
-      "state": "ID",
-      "source": "Idaho State Journal",
-      "category": "news",
-      "published_at": "2027-01-01T16:03:46+00:00"
-    },
-    {
-      "headline": "Veeder: Time means nothing yet everything",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fNDRGREw3OFB4Ny12RE1HZ0tpZXM5TW1qTjVRQXRBQmQxdzVuVTNnaDU5UmIyekNQV0VPMjFlcmFzWGc2V0ZhZEM3dm5fNHpxQmw2dWNUVDlmODkwQy1mZHVjeVc0ZVc5bURDbHNqYXRlQnpjZUxpdmozRGIzQ3c?oc=5",
-      "state": "ND",
-      "source": "InForum",
-      "category": "news",
-      "published_at": "2027-01-01T16:02:38+00:00"
-    },
-    {
-      "headline": "Trump's Cuba, Tuberville\u2019s National Guard, Kay Ivey\u2019s legacy, and more on Alabama Politics This Week",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXk0ZVJXSi1pdWtMYl91R0pORWFlNjdCY2lHajdyLVl1TVBLcTdxNnhnVVg5eGlneW9QNms1LUw1TktQSEdhdGdmWl9fT3hvUEt2SWg5ODVSWUJFNmE4WnRzRURadWhDUnZCQlkxdW5RbURBbjV2UTAxNVlWVjF5Rnp3Y1N3NnhYTXc4aTlESWRKeWZiTkpCUUp6RUFlUHRKSGdlalc3QjVaaVpZNXBLTkd2aGtkTzdlVGpjbkNmcUE4QQ?oc=5",
-      "state": "AL",
-      "source": "Yellowhammer News",
-      "category": "politics",
-      "published_at": "2027-01-01T16:00:43+00:00"
-    },
-    {
-      "headline": "How Arkansas can fix the interior defense and rebounding issues",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVdtOGFWOW9xZHpmWk1DaVdpTGVNNHlyQWs5Y19iSkpvcEdpSjFtWk1Wazl1VGhFcFNmQlA4UU1CT0FnMXlmUXVyNkMyYmdiaERpVzZfZGRfTE9IZTZGVFBEeHcwS1haeVhYMGxfemVVeWJGSDFVeHBQUWJnX0tveXl4SVpQZkhoQXZ6NG9OQl85ZjdfX1YtWG9sdnpUYm1SNjhPal81Njg?oc=5",
-      "state": "AR",
-      "source": "On3",
-      "category": "news",
-      "published_at": "2027-01-01T16:00:07+00:00"
-    },
-    {
-      "headline": "David A. Reed",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vdTBzQTVOUWFMSHhQLWhUV1Y3RVdXSTlnN2xIdlM3V2xVV1N5ekoxOGxmM0daend3d25Jdi1PSFEwOXR4aXh2M2RnNzR6eklXckxzMTJXT2w?oc=5",
-      "state": "VT",
-      "source": "VTDigger",
-      "category": "news",
-      "published_at": "2027-01-01T15:57:15+00:00"
-    },
-    {
-      "headline": "Oklahoma tribal leaders adopt resolutions, elect officers, outline priorities for 2027",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOemNXNVpnVDRtMWZGRVNYcGZiNG1GbkdvWmhSWEwwYnNnU0tfT3I3RC1CLUVjSmlTVmRZSHdpYUtoUkdoOWhoUUZVaVBkVW4yRTh6THVRYW1jcmZSWXVlY1JZTm1OTG42VXN1TUpkOV9BZTNhbnZ5NHdXdERocmFEdjZGY3dyazlpMHBnSWRIR2toVTRlWmRLRzVuNmhJdjFPa3U5Z203SVR2ZWF6RU5ERDMwR01SWVFjREl5U1lzTmJ3bDU2eDR4RUxUczFpcklQOFdscS05UlVjLWVNZHdNOHk4UDlpYXo0dF91eVJxRjBqaV8zcUYzUEhzbDJrSVR2cDV0ay1B?oc=5",
-      "state": "OK",
-      "source": "Tahlequah Daily Press",
-      "category": "news",
-      "published_at": "2027-01-01T15:55:00+00:00"
-    },
-    {
-      "headline": "Deb Haaland takes oath of office to become New Mexico governor",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVm90eUFJcHV5MDg3Uk5yNFoyVW1RdFJyR2VhYzhNUDlvcGlrcUQ5aE9XQUFnbFdVZE5hT0hiQmtsT29jTTQ5N1l2eG1keENIMHVsS2M0b1VxYzVEcFNyMGZXVWp5NHpKMV9WazhCZXZxdnZ4WWZjU0hrV0J3dWplTVZiVGpyUTNPZ3R1THdJTURtakJYNEZkbEtXQ01xV1BCU2c?oc=5",
-      "state": "NM",
-      "source": "KOAT",
-      "category": "politics",
-      "published_at": "2027-01-01T15:53:00+00:00"
-    },
-    {
-      "headline": "Policy Choices Didn\u2019t Make Connecticut More Affordable",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQi1WTmU0d092RWVVcnZxQmlsWlVwRUNNbjVUYWpiUEJsRTFUdU9hWkZnb2Q4ZWFOc2JpUjZjUTlHOHRUbGkwelRKZ2JVRXcxQ0lXYXhqdlFNbFFSZENCN1pQNk5qYlRlZ1VDaEdDZzZaRVhnWFQtUTNtTXhpNnkzUm4xVl9xU2R6akE?oc=5",
-      "state": "CT",
-      "source": "CBIA",
-      "category": "news",
-      "published_at": "2027-01-01T15:52:01+00:00"
-    },
-    {
-      "headline": "New Virginia laws taking effect January 1: What Virginians need to know in 2027",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzk2Z1k5OXRrdmoxel9qQjdSX2tPM21GM2toWHIyMmp5V0Y4S01WaUFiYkhXN2lJaFdMX1RlUVpXdl9IakVWTEdTeXU4aWJNMlVTZ3RIbUVkX3N4cGhUZ21IUWNVMDU5alhPRlZGYlZEUFNBNlVoeTBiYkRfaHE0Q0wwamFqX2F0R2c0YjV2dkw4ZGc?oc=5",
-      "state": "VA",
-      "source": "Yahoo",
-      "category": "news",
-      "published_at": "2027-01-01T15:49:10+00:00"
-    },
-    {
-      "headline": "Car crashes into Starboard tent",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT3hJdk5oTk5jM0phZm5NUE1DSXBQYkZaOUJjaUJYa2dRd1hPSURZbE5sd0VGU3Bzd0Q4Q3dGc2h5Z1JZeHFTMW9SaGhvcHRtZ2N3elk1b3ZDVVFvd1hrajF3NjZFVWNvTzB1b3JUQXpvRkZ6Sk91aFZRcElSVTdFMTYxODY0N3d5SGJ6elFLWDR6ZEZCTHp3R1I2WGZuWHFNR0RGcjBuTlBTRmZYYUF6RWxZXzhpcDdYWnVnUDJGdThrU21kcGZDa1ozZjZVN2Y1S2JfaQ?oc=5",
-      "state": "DE",
-      "source": "WDEL",
-      "category": "news",
-      "published_at": "2027-01-01T15:49:03+00:00"
-    },
-    {
-      "headline": "Estranged husband kills Swansea wife, two young daughters before taking own life, DA says",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQakxhMjZUYVQ1TF9LOWh4TFNGTm1zR2JQZ0lCXzhZU0UtYVZCa3JYYzdidUZGMTB6S05xdHpTOFhqSVFJYk85Zl9tekJTWVcxMk1sc3FwMDE4Q1NWV0p6eGxWdDJHOGhEYlZGTlpSZXl3SmZuNHgxZlMtRkxtVjBvZHIzSk1tTDF1bDBVNXc4dFpWMTF6SGdJMkgyNFc3eDJPN09LazBRbUt2eXRVMFdrRDdORll2SERCSXlDYmpxZmdRMEd6bU1hSmljRmpDaXhwQ3YwZVBDSkppMlA4RE05LXdEVG8wZWNvR1Bj0gH_AUFVX3lxTE1PckRTZmMzdkd2VV9ORzkxdEg0RHR5RzZ2cGFkN3RXbnJyb0xTQUZZRW4tcGQ3WHRxM3NMSF9mcXNGbWNLUHo2V05DTmp4OTZpWGkwSENLZ0h0VXQxb0VfMXp4a1hWYTZyMTQ2TzBUME1UU0kyaE9pUmFrZTJrczlsY0VGbnpidXE1N1M2ZGFlVmhVVkZZUVZSZDY5UGRNbTBuazgtcjNyMjc0bkZ0NE40d01PYTZMZm1rcUlqODlWWDZFTlpnLUE0b0tIUHVuTmtjRmlibVhpUllHdWdhaWpIanVIaG10c010Qi1uZ1dQVVZlbmlrbVAxMGlwVVlyOA?oc=5",
-      "state": "MA",
-      "source": "Boston 25 News",
-      "category": "news",
-      "published_at": "2027-01-01T15:43:52+00:00"
-    },
-    {
-      "headline": "New Florida laws take effect Jan. 1: Here\u2019s what you need to know",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXBZZWJkZkZkU2xRVnBJckUycDFCbF9tbHBMVXgtRGVJX2VsYi1pcVJOZ0ZybGctWXc1bVUtVmNFbjVmb0N6eTE1WkJXZDZublZRd0FTek1pQlFiM0txVDI0eUl3aXJ0c0daUW9hT2psbVVpNTJfYUs4SUVFUDNpdC1LaTM2aFpzNXdxQWd2RWw4X0RZbFIxUEtOUmtpVFRSeU1HLXdycDQxa3IteWVjWA?oc=5",
-      "state": "FL",
-      "source": "WPLG Local 10",
-      "category": "news",
-      "published_at": "2027-01-01T15:40:47+00:00"
-    },
-    {
-      "headline": "Audubon County Extension Welcomes New Office Assistant",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlE0RC01a254dTFvWURDRUFyczY4OVhjQjdKaUt3YWVVRUlTc2xXQW9xd2ZPYjVfZDJiTl9TU001X1hPUzh0OGJ0MHM2Ujg3bUd6UVg4a09JUk9FbF9oc0RRdG9CQVVXLThXUmJsclVDYkZsM1dGWG1nZ0FVZE01RUJEdVhPQTdBWlFEbXQ5OUdxcGdO?oc=5",
-      "state": "IA",
-      "source": "The Audubon County Advocate Journal",
-      "category": "news",
-      "published_at": "2027-01-01T15:40:00+00:00"
-    },
-    {
-      "headline": "Indiana\u2019s first baby of 2027 born minutes into new year",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWZCeVE4QzVWNy1hcGpKaDFiTWJIblVhSmNkbk5lV01oeEVNTlJDZENUSktkVDA1SDNFWWJ4U0tjMXNhVGNjWDlrVjRyanM3T192aWZGVk1USi1ELWJfOHc4VFI3eTdWWlAzSGVVZ0tyb2hzeUhvSldrTXowendqRWppeUkxSl93TnBoMTA0aWZrZGtFX1ZYQ2ZR?oc=5",
-      "state": "IN",
-      "source": "WISH-TV",
-      "category": "news",
-      "published_at": "2027-01-01T15:40:00+00:00"
-    },
-    {
-      "headline": "Steptoe & Johnson PLLC opens Beckley office",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByUHA5OVAxcGlnLUY5b212Umd4T1c1cWg5bjUzMFRwZmV0RTZITTFoYUQzeHJoaWV1SG42b0M5VXh6YmppRWVkTG9yZ2RQVWRyZVVKUHhtSGt3dVhFWWV6cFBjQjFQRlVaa1F1TlBpMGV0amhfV0loUkd2Z3A?oc=5",
-      "state": "WV",
-      "source": "WV News",
-      "category": "news",
-      "published_at": "2027-01-01T15:36:24+00:00"
-    },
-    {
-      "headline": "The top trending Google searches in Columbus and the U.S. in 2026",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHVGbDVFc0d6MzM4Y3hSSEhzMjFsOWRERXktelBwOVltVVRmdXA4RzZ1OUZQSXRJT1FZNVgxOWhWWk05UTFXWTRwYmxaVTl4bF9uUjA2aTY5anR4eTJYMTdjQkFEQWRSUEJ6eHFBUktGODNhU01YN0VhSV9FMW5faVdqcTNiQTlyQUZsM2s4cy0waXlqTEJUSmhyQzNMSTc3eHfSAacBQVVfeXFMTl9ZX1o3OUZCV1htb3pZOVMycHpJZC1hWENsanVMTkFQYTc3NVFuR1FsVHBsVW9VWDhXWEtMaDllSXpkMkRLRC1GZ3lfbHlPN0JhcThxZG9NVzR2aG1VNlhCNXlDR0tOX2VTcW9hZ1k2SHBRSmJMNHl3UTkyMU9sYTdmeC1PMWdrY3BNRm5hOHljeHZMTFN0SVdRRUhUd0otdllWaldPQ1k?oc=5",
-      "state": "OH",
-      "source": "NBC4 WCMH-TV",
-      "category": "news",
-      "published_at": "2027-01-01T15:30:00+00:00"
-    },
-    {
-      "headline": "South Dakota To Receive $1.9 Million From $337 Million Snapchat Settlement",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUzJFS1FIVEs3MmVVbGpkV1RMc2pEaDZVNUpxWHJ6eUQwMkViMmlDUmFxbVNPMk8xbGJSSkpMTVlyZHFWMzNrV2drenJtSmNHcGoyMG5qajFadGNWZDAxZnd3VTJ2OHlKT3pPQnMyTkl1bmpZSnhTU3NoN2s2SDFWME9KZlFyZEpkVE8zTFdkbXdOODh2?oc=5",
-      "state": "SD",
-      "source": "Mitchell Now",
-      "category": "news",
-      "published_at": "2027-01-01T15:08:38+00:00"
-    },
-    {
       "headline": "What's Brewing: 1/1/27",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWY4QW9Hd3J4YzA5Q1BNZ3FPV09UcFkzWGVuejZnRDN5aER2VmNRX1RMT0NneHRKdkpYMUxpbzl6Ukd3M1ZNLUI2M0xjd2Q1Z2ZsMDE3aGt3QWVROFNOMWprMm9BYnZmTFFUZlBiUVM3TTVKVk5oWF9HWFFRTjVVd1FPR1B1YUdIY1ludGFGa05kTEpJWmpwdzJMcnpBNVYwRVFReGdXaUdBek5QcUsyUzVoelZLMkNvQWpGUGFDczQ?oc=5",
       "state": "MT",
@@ -316,92 +396,12 @@
       "published_at": "2027-01-01T15:03:00+00:00"
     },
     {
-      "headline": "These were the most-read CPR stories in 2026",
-      "link": "https://www.cpr.org/2027/01/01/most-read-stories-2026/",
-      "state": "CO",
-      "source": "Colorado Public Radio",
-      "category": "news",
-      "published_at": "2027-01-01T15:00:00+00:00"
-    },
-    {
-      "headline": "Watch Maryland vs Ohio State Live: Streaming, TV Channel & Start Time (Jan 2, 2027) | WCBB",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRzh6R1IxbUExN1pJa0tBeUJYcldhdU5zNmN6dXA2Ymc1TnVnblFpNEhWUW5xLWpsWkZJU3hScFdOdU1iUXFkRHRYVklZc05PSVRSY0ZRNE5tX2ROVm9HZlpSOGpVcDlkUnNTZ05YY1hsTUhSSERzdFpWZG9IMDBleEhEWnVlVjhRM1k4TDN2ZzB5S0trLS1GTGxXTU5EN000TmFPelVlQWpId2ZPOFBFTjFwTzBIZzYtaFhjMGwtSGRRZzFfbDJV?oc=5",
-      "state": "MD",
-      "source": "FOX One",
-      "category": "news",
-      "published_at": "2027-01-01T14:54:59+00:00"
-    },
-    {
-      "headline": "New initiatives to expand workforce training",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzN2ZVlMY0NqTU5tVmNTSEJqS19MNjVJOXRLSDBpTTk1S1Q4YVJaMTRvMllENW1NZDktVjF3ekMwY0FZU0dvb3B1NE40NzlsMV9iclJVbExJZ3lhX2pGTHpuU3pBR1VGSXY4RlVZQV9tV04ta0x2bGlJTGdsTFV2UHJKei0yaVBsTXBj?oc=5",
-      "state": "NV",
-      "source": "Northern Nevada Business Weekly",
-      "category": "business",
-      "published_at": "2027-01-01T14:52:38+00:00"
-    },
-    {
-      "headline": "Man killed after hitting parked CMV on Interstate 10 in Louisiana",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa196N2l0cjY4QlBZSi1VQWJQMFp2eEliZTBxQllxdnR2VS1LTTVMd1JzdnhqWG1iN0lDamNqVXdvZEloYXM1b2g5cE0xekJ3QjBCNXJvaG9xREhXQTVlbjlIWWJsaUZLdFJ5a0pCZG1xZ0FmLV9nRmFwd1RyWG54SXkwVzJnUlA2SklzMUdlUEVOSGtTaFN1NnBKM2pndng3UE1DbU9DVm96ckRyajZuS0ZaVFRWaXVJ?oc=5",
-      "state": "LA",
-      "source": "TheTrucker.com",
-      "category": "news",
-      "published_at": "2027-01-01T14:52:14+00:00"
-    },
-    {
-      "headline": "NYPD detective recalls going into \u2018dad mode\u2019 to rescue 6-year-old girl from frigid river",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGhZRGRhOTVOamZ2LThFT0NDZDFOWmlHS3lsUGxteHdOZzZtelhhOEdRS3ptOUd1MWIzaDFaYmdGSEpCTGZXR2RoRU0tZ2ZtSEhqaGhKNjdSNWNzZGVma1c4YjVsZFoyS3MwTGhuN3lXNjFMN1NyWFR4bE01VEwxREdWakt6M1Bxa3hvN0V5aks2bVFyV0NpMld1dkdOTllWY094UEVjdVF4Z3NJa3ZZMEphMUp1RlFaYmZVemUzd2ZVOFpp?oc=5",
-      "state": "HI",
-      "source": "Hawaii News Now",
-      "category": "news",
-      "published_at": "2027-01-01T14:49:00+00:00"
-    },
-    {
-      "headline": "Do law changes bode a comeback for NH\u2019s troubled timber industry?",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGpNMXhHa1FCc2RHdUQ1aGFLVmU0YVJYZEsyclNGQnk5YU5uTWhNTGhQRXRmMGJ6YzdIMjJSMnhxYXFkakJUd2pRNWZxV0FUczBOYnMyVEVXMnI2NHpHWmNJSHctOFp3T2REaktLS3h4M0hQUGk3bXp2YlBQdnd0cmVNZXpsN05yWVdpTDlmczl3WDFjWVdWaldWWk9ta25JaFZnZW1R?oc=5",
-      "state": "NH",
-      "source": "New Hampshire Public Radio",
-      "category": "news",
-      "published_at": "2027-01-01T14:35:00+00:00"
-    },
-    {
-      "headline": "Pennsylvania brewery behind York\u2019s Central Market closes after 15 years",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNczFEVnpMUzNiRVVzV2FvVEdsOGdtNnlBOVQxMHZTNURqckNNN29NdmdjSTZCVk1GR2V0Yl92NmlZQkIwVXl0Y2JGVjB4ZllKRndhWFdiVHJxZDIwQzBtSEpfOEIwZFVqeWQ4a094Q09uUEkxWUluZUs0dzNvQTBmd3p6SGpaRDR6NnZXVmZMbmVCc3N1ODd0T2VVOEN2X0pzT1dSOTFCLUF3aDFGRENuZDY2ZzFtQVVrQ0g0YmRDWkc1MnBCcDZ0Nm1FQU4zN0tmMWktMA?oc=5",
-      "state": "PA",
-      "source": "NewsBreak: Local News & Alerts",
-      "category": "business",
-      "published_at": "2027-01-01T12:12:29+00:00"
-    },
-    {
-      "headline": "Happy New Year and welcome to 2027!",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMkx6M3RhYVB1UDJZMUdSQl92d1YtV3l3blBVT3poZGlQLXRicTlpTlVyb2FVSTZ4MnhxTkRWcGR1Y2FGQnFTZlhwZUdyOU9lbDJMODZyRnFDTXp3aWhQcUp6UVNES0U1cTc5UVZKdHlXVUMzNGxuYW14ZUpHX1JDZENiR0NWTE8yVDRVV1N6OWlEVDJsbWJyNUhPOFRTRGVqc1hHZFBjN2Jtc29wUS1WSEVrSHktRlJiTjRPS2F1Ynp5N0Q3dUFsVXd3?oc=5",
-      "state": "WY",
-      "source": "WyomingNews.com",
-      "category": "news",
-      "published_at": "2027-01-01T12:00:00+00:00"
-    },
-    {
       "headline": "Seven ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzVhQ1Q5N0lseUZDLWdvXzdtT0tRa0pQcld6dG9uemdQcEotWFNZZkFOYVExTDFHVXlUMGJucF9LUS1jdFg1MjZaSE0wVVZjQVVDRDlXUDRsVUtIcUJrUnU1VGNYeWpzLXl4UXg2TmxxY3Y0OE5ScjZjR21scWFqempVV19XZ254NHZ1ZW5PUjhFano2TnVtVkNYREh0ZkR4Nk1MUktZd25EWkU?oc=5",
       "state": "MO",
       "source": "ESPN",
       "category": "news",
       "published_at": "2027-01-01T11:15:00+00:00"
-    },
-    {
-      "headline": "Maine community saying no to undersea data center",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc1ZTSENacERSVHFudlJWMjd6U2ZkdzZpQ0RTd3VUeW5LS3ZPTGVENGNFRzB2VGhmMGxrS2Y5aVZ1cEJkT3BrUDA0dXJnVmtiMTlsdWRrWTFPZUhlZW5pVzR1RTNEWFhqemhOei1rOGNSMGIybzNUUTdBb1hsT0M4MmlqdEdoWWdYME5VSWo3SjRyaW5yTEVvZ0VvRlNwVVZTdUVxdVR3dWhuSDJxeHdNQmVQZFZLeE84ZEUyVGxZYUJuREhwMUJQdGtKQ2t1THpfNTBETGU4eHlrTGxQOWNBbUluckVFR0ZsZ3pEZnVoRWo?oc=5",
-      "state": "ME",
-      "source": "spectrumnewsnecn.com",
-      "category": "tech",
-      "published_at": "2027-01-01T11:00:00+00:00"
-    },
-    {
-      "headline": "Mom discovers someone was living in basement",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdHl4T1lZQjBGamJpT3dfTjZNcG9yamwxT0o1dUE1OWdDUXV0UmZfQ2F1aHRGMnVfYktpSzc5MklpR0pCRE13VTJOZnNyZnR1YURIM3RVTjhDYjVzSk8wRy1CdHRlYUJhcjVjc3FXbEc3RldwcjF1V09aZ3M0X25FREVSekZSNFh1UFBKZFFxWmNpWnlBX3BVcw?oc=5",
-      "state": "AK",
-      "source": "Alaska's News Source",
-      "category": "news",
-      "published_at": "2027-01-01T09:22:00+00:00"
     }
   ]
 }
